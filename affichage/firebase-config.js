@@ -1,6 +1,6 @@
 // firebase-config.js
 const firebaseConfig = {
-  apiKey: "AIzaSyDiDLte8CKDgi1KB78Nx9UAD4dhPvWFrB0",
+  apiKey: "",
   authDomain: "vehicle-monitoring-1533c.firebaseapp.com",
   databaseURL: "https://vehicle-monitoring-1533c-default-rtdb.firebaseio.com",
   projectId: "vehicle-monitoring-1533c",
