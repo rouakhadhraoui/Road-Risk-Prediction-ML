@@ -1,0 +1,10 @@
+# Environnements virtuels Python
+venv/
+tfjs_env/
+
+# Données trop volumineuses
+data/*.csv
+
+# Fichiers temporaires / cache
+__pycache__/
+*.pyc
